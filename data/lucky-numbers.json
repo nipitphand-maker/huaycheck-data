@@ -2,70 +2,13 @@
   "schemaVersion": 1,
   "drawDate": "2026-12-01",
   "drawDateThai": "1 ธันวาคม 2569",
-  "generatedAt": "2026-11-29T20:07:24.576Z",
-  "sourceCount": 5,
+  "generatedAt": "2026-11-30T07:02:43.997Z",
+  "sourceCount": 3,
   "sources": [
     {
       "site": "sanook",
-      "name": "เลขเด็ด 1/12/69 โค้งสุดท้าย แม่ค้าหวยมาเผยเอง เลขไหนขายดี? แห่ซื้อจนเกลี้ยงแผง",
-      "url": "https://news.sanook.com/9913622/",
-      "lead": [],
-      "two": [],
-      "three": [],
-      "lines": [
-        {
-          "label": "เลขแม่น้ำหนึ่ง",
-          "text": "60, 69, 62, 90, 20, 92"
-        },
-        {
-          "label": "เลขน้องแต้ว",
-          "text": "03, 605, 05, 594"
-        },
-        {
-          "label": "เลขธูปปู่องค์ดำ",
-          "text": "163, 31, 36, 61"
-        },
-        {
-          "label": "เลขพ่อน้อยพังโคน",
-          "text": "305, 734, 05, 34, 784"
-        },
-        {
-          "label": "เลข 114 ปี หลวงพ่อเกษม เขมโก",
-          "text": "114, 28, 82, 83, 14"
-        },
-        {
-          "label": "เลขขบวนแห่หลวงพ่อโสธรทางน้ำ",
-          "text": "69, 79, 585"
-        },
-        {
-          "label": "เลขยอดกฐิน หลวงปู่ศิลา สิริจันโท",
-          "text": "340, 82, 95, 40"
-        },
-        {
-          "label": "เลขทีเด็ดนกตาทิพย์",
-          "text": "31, 33, 35, 37"
-        },
-        {
-          "label": "เลขรำลึก 126 ปี วันสถาปนากองทัพเรือ",
-          "text": "126, 12, 26, 43"
-        },
-        {
-          "label": "เลขสลากกินแบ่งรัฐบาล รักชนก ศรีนอก",
-          "text": "428, 112"
-        },
-        {
-          "label": "เลขสลากสัญจร จ.ตาก",
-          "text": "430, 53, 59, 44, 30, 493, 63"
-        }
-      ],
-      "images": [
-        "https://s.isanook.com/ns/0/ud/1982/9913622/1.jpg"
-      ]
-    },
-    {
-      "site": "sanook",
       "name": "หวยปฏิทินจีน",
-      "url": "https://www.sanook.com/news/9913162/",
+      "url": "https://news.sanook.com/9913162/",
       "lead": [
         "5",
         "8",
@@ -198,122 +141,61 @@
       "images": [
         "https://s.isanook.com/ns/0/ud/1982/9912938/719575.jpg"
       ]
-    },
-    {
-      "site": "sanook",
-      "name": "หวยคำชะโนด",
-      "url": "https://www.sanook.com/news/9912782/",
-      "lead": [
-        "19",
-        "13",
-        "2",
-        "3",
-        "47",
-        "30",
-        "1",
-        "7",
-        "12",
-        "5"
-      ],
-      "two": [
-        "17",
-        "47",
-        "30",
-        "19",
-        "13",
-        "05",
-        "73",
-        "09",
-        "64",
-        "57",
-        "94",
-        "67",
-        "15",
-        "96",
-        "16",
-        "97",
-        "98",
-        "34",
-        "54",
-        "36"
-      ],
-      "three": [
-        "164",
-        "194"
-      ],
-      "lines": [
-        {
-          "label": "เลขสองตัวเน้น",
-          "text": "47, 30, 19"
-        },
-        {
-          "label": "เลขสองตัวชุดอื่น",
-          "text": "13, 05, 73, 09, 64, 57, 94, 67, 15, 96, 16, 17, 97, 98"
-        },
-        {
-          "label": "เลขสามตัว",
-          "text": "164, 194"
-        }
-      ],
-      "images": [
-        "https://s.isanook.com/ns/0/ud/1982/9912782/888.jpg",
-        "https://s.isanook.com/ns/0/ud/1982/9912782/888_1.jpg"
-      ]
     }
   ],
   "topTwo": [
     {
       "digits": "30",
-      "mentions": 3
+      "mentions": 2
+    },
+    {
+      "digits": "03",
+      "mentions": 1
     },
     {
       "digits": "05",
-      "mentions": 2
+      "mentions": 1
+    },
+    {
+      "digits": "08",
+      "mentions": 1
     },
     {
       "digits": "09",
-      "mentions": 2
+      "mentions": 1
     },
     {
       "digits": "13",
-      "mentions": 2
+      "mentions": 1
     },
     {
       "digits": "15",
-      "mentions": 2
+      "mentions": 1
     },
     {
       "digits": "19",
-      "mentions": 2
+      "mentions": 1
     },
     {
-      "digits": "47",
-      "mentions": 2
+      "digits": "27",
+      "mentions": 1
     },
     {
-      "digits": "57",
-      "mentions": 2
-    },
-    {
-      "digits": "64",
-      "mentions": 2
-    },
-    {
-      "digits": "67",
-      "mentions": 2
+      "digits": "35",
+      "mentions": 1
     }
   ],
   "topThree": [
     {
+      "digits": "085",
+      "mentions": 1
+    },
+    {
       "digits": "164",
-      "mentions": 2
+      "mentions": 1
     },
     {
       "digits": "194",
-      "mentions": 2
-    },
-    {
-      "digits": "085",
       "mentions": 1
     },
     {
