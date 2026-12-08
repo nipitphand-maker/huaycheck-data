@@ -15,7 +15,7 @@
  * No dependencies — plain Node 20+ (global fetch).
  */
 
-import { appendFileSync, writeFileSync, mkdirSync } from 'node:fs';
+import { appendFileSync, existsSync, readFileSync, writeFileSync, mkdirSync } from 'node:fs';
 
 const UA =
   'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126 Safari/537.36';
@@ -319,6 +319,15 @@ async function main() {
   const { generatedAt, ...stable } = payload;
   writeFileSync('data/lucky-numbers.json', JSON.stringify(payload, null, 2) + '\n');
   writeFileSync('data/.content-hash', JSON.stringify(stable));
+  // Per-draw archive so the app can show "which สำนัก got it right" after the
+  // draw — lucky-numbers.json moves on to the next draw. Keep the richest
+  // snapshot: articles get pulled/trimmed on draw day.
+  const archive = `data/tips/${drawDate}.json`;
+  const lineCount = (p) => p.sources.reduce((n, x) => n + (x.lines?.length ?? 0), 0);
+  mkdirSync('data/tips', { recursive: true });
+  if (lineCount(stable) > 0 && (!existsSync(archive) || lineCount(stable) >= lineCount(JSON.parse(readFileSync(archive, 'utf8'))))) {
+    writeFileSync(archive, JSON.stringify(stable, null, 2) + '\n');
+  }
   console.log(
     `Wrote ${deduped.length} sources, topTwo=[${payload.topTwo.slice(0, 5).map((t) => t.digits)}]`,
   );
