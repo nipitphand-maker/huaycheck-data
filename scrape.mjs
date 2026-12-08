@@ -325,7 +325,17 @@ async function main() {
   const archive = `data/tips/${drawDate}.json`;
   const lineCount = (p) => p.sources.reduce((n, x) => n + (x.lines?.length ?? 0), 0);
   mkdirSync('data/tips', { recursive: true });
-  if (lineCount(stable) > 0 && (!existsSync(archive) || lineCount(stable) >= lineCount(JSON.parse(readFileSync(archive, 'utf8'))))) {
+  // Freeze once the draw is out: articles published after it recap the result
+  // and would make every "tipster" look right. The draw can be moved up to
+  // 2 days early (1 Jan → 30 Dec), so also freeze when the verified result for
+  // a date within 3 days of this nominal one already exists.
+  const drawStart = Date.UTC(draw.y, draw.m, draw.day, 14 - 7, 0); // 14:00 ICT
+  let drawn = Date.now() >= drawStart;
+  try {
+    const latest = JSON.parse(readFileSync('data/thai-latest.json', 'utf8')).drawDate;
+    drawn ||= Math.abs(Date.parse(latest) - Date.UTC(draw.y, draw.m, draw.day)) <= 3 * 86_400_000;
+  } catch { /* no verified result file — time check only */ }
+  if (!drawn && lineCount(stable) > 0 && (!existsSync(archive) || lineCount(stable) >= lineCount(JSON.parse(readFileSync(archive, 'utf8'))))) {
     writeFileSync(archive, JSON.stringify(stable, null, 2) + '\n');
   }
   console.log(
