@@ -36,11 +36,19 @@ const THAI_MONTHS_ABBR = [
 
 /** Next nominal Thai draw (1st/16th) in ICT. Holiday shifts don't matter here —
  *  news headlines always use the nominal date. */
-function nextDraw() {
-  const ict = new Date(Date.now() + 7 * 3600 * 1000);
+// latestDrawDate = drawDate of data/thai-latest.json. On the 2nd/17th GLO may
+// have moved the draw to today (16 Dec 2569 → 17, 1 Jan 2570 → 2): keep the
+// 1st/16th draw until its verified result exists, so draw-day tips stay up.
+export function nextDraw(now = Date.now(), latestDrawDate = null) {
+  const ict = new Date(now + 7 * 3600 * 1000);
   let y = ict.getUTCFullYear();
   let m = ict.getUTCMonth(); // 0-based
   const d = ict.getUTCDate();
+  if (d === 2 || d === 17) {
+    const nominal = { y, m, day: d - 1 };
+    const got = latestDrawDate && Math.abs(Date.parse(latestDrawDate) - Date.UTC(y, m, d - 1)) <= 3 * 86_400_000;
+    if (!got) return nominal;
+  }
   let day;
   if (d < 2) day = 1;
   else if (d < 17) day = 16;
@@ -283,7 +291,9 @@ function aggregate(sources, key, topN) {
 }
 
 async function main() {
-  const draw = nextDraw();
+  let latest = null;
+  try { latest = JSON.parse(readFileSync('data/thai-latest.json', 'utf8')).drawDate; } catch { /* none */ }
+  const draw = nextDraw(Date.now(), latest);
   const forms = dateForms(draw);
   const drawDate = `${draw.y}-${String(draw.m + 1).padStart(2, '0')}-${String(draw.day).padStart(2, '0')}`;
   console.log(`Target draw: ${drawDate} (${forms.join(' | ')})`);
