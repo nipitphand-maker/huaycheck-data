@@ -53,17 +53,19 @@ function nextDraw() {
 }
 
 /** All textual forms a Thai news headline uses for this draw date. */
-function dateForms({ y, m, day }) {
+// GLO moves a draw to the next day for holidays (16 Dec 2569 → 17, 1 Jan 2570 → 2),
+// and headlines then use the actual day, so match the day after too.
+export function dateForms({ y, m, day }) {
   const be = y + 543;
   const be2 = String(be).slice(-2);
-  return [
-    `${day}/${m + 1}/${be2}`,
-    `${day}/${m + 1}/${be}`,
-    `${day} ${THAI_MONTHS_ABBR[m]} ${be2}`,
-    `${day} ${THAI_MONTHS_ABBR[m]} ${be}`,
-    `${day} ${THAI_MONTHS_FULL[m]} ${be2}`,
-    `${day} ${THAI_MONTHS_FULL[m]} ${be}`,
-  ];
+  return [day, day + 1].flatMap((d) => [
+    `${d}/${m + 1}/${be2}`,
+    `${d}/${m + 1}/${be}`,
+    `${d} ${THAI_MONTHS_ABBR[m]} ${be2}`,
+    `${d} ${THAI_MONTHS_ABBR[m]} ${be}`,
+    `${d} ${THAI_MONTHS_FULL[m]} ${be2}`,
+    `${d} ${THAI_MONTHS_FULL[m]} ${be}`,
+  ]);
 }
 
 // ── HTML helpers ────────────────────────────────────────────────────────────
@@ -170,7 +172,7 @@ function sourceName(title) {
 async function scrapeKapook(forms) {
   const hub = await fetchHtml('https://lottery.kapook.com/luckynumber');
   const cards = [...hub.matchAll(
-    /<a[^>]+href="(https:\/\/lottery\.kapook\.com\/view\d+\.html)"[^>]*>([\s\S]*?)<\/a>/g,
+    /<a[^>]+href="(https:\/\/lottery\.kapook\.com\/view\/?\d+(?:\.html)?)"[^>]*>([\s\S]*?)<\/a>/g,
   )];
   const seen = new Set();
   const picks = [];
