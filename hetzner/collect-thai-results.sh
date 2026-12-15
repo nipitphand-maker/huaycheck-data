@@ -26,6 +26,8 @@ today=$(TZ=Asia/Bangkok date +%F)
 if [ "${1:-}" = "--check" ]; then
   # GLO moves these draws (16 Jan→17, 1 May→2, 1 Jan→30 Dec): no draw on the nominal day.
   case "${today:5}" in 01-16|05-01|01-01) exit 0 ;; esac
+  # One-off GLO moves (royal cremation 16 Dec 2569 → 17; checked by their own cron lines).
+  case "$today" in 2026-12-16) exit 0 ;; esac
   got=$(node -e "console.log(require('./data/thai-latest.json').drawDate)")
   [ "$got" = "$today" ] || alert "no verified result for $today yet (latest file: $got). App falls back to on-device scraping."
   exit 0

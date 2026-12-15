@@ -21,7 +21,7 @@ checks = [
     ("ลาว", "nipitphand-maker/huaycheck-lao-data/main/data/lao.json", lambda d: d["draws"]["lao_pattana"]["date"], 4),
     ("ฮานอยพิเศษ", "nipitphand-maker/huaycheck-hanoi-data/main/data/hanoi.json", lambda d: d["draws"]["vn_hanoi_special"]["date"], 1),
     ("ฮานอย VIP", "nipitphand-maker/huaycheck-hanoi-data/main/data/hanoi.json", lambda d: d["draws"]["vn_hanoi_vip"]["date"], 1),
-    ("ฮานอยปกติ (XSMB)", "khiemdoan/vietnam-lottery-xsmb-analysis/main/data/xsmb.json", lambda d: d[-1]["date"], 1),
+    ("ฮานอยปกติ (XSMB)", "khiemdoan/vietnam-lottery-xsmb-analysis/main/data/xsmb.json", lambda d: d[-1]["date"], 2),  # upstream commits ~09:30-11:45 ICT, near our 12:00 check
 ]
 bad, lines = 0, []
 for label, path, pick, max_age in checks:
