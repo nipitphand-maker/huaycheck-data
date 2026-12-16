@@ -2,9 +2,25 @@
   "schemaVersion": 1,
   "drawDate": "2026-12-16",
   "drawDateThai": "16 ธันวาคม 2569",
-  "generatedAt": "2026-12-16T05:42:19.637Z",
+  "generatedAt": "2026-12-16T16:51:56.660Z",
   "sourceCount": 9,
   "sources": [
+    {
+      "site": "kapook",
+      "name": "หวยท้าวเวสสุวรรณ",
+      "url": "https://lottery.kapook.com/view/501186",
+      "lead": [
+        "4"
+      ],
+      "two": [
+        "24",
+        "44"
+      ],
+      "three": [
+        "244",
+        "542"
+      ]
+    },
     {
       "site": "kapook",
       "name": "เลขธูป",
@@ -124,8 +140,8 @@
       "name": "หวยปฏิทินครอบครัวข่าว",
       "url": "https://lottery.kapook.com/view/500799",
       "lead": [
+        "58",
         "59",
-        "50",
         "95",
         "38",
         "19"
@@ -160,25 +176,6 @@
         "542",
         "017"
       ]
-    },
-    {
-      "site": "kapook",
-      "name": "หวยเสือตกถัง",
-      "url": "https://lottery.kapook.com/view/500736",
-      "lead": [
-        "8",
-        "59",
-        "50",
-        "95",
-        "38",
-        "19",
-        "2",
-        "3",
-        "80",
-        "81"
-      ],
-      "two": [],
-      "three": []
     },
     {
       "site": "sanook",
@@ -254,6 +251,10 @@
       "mentions": 2
     },
     {
+      "digits": "24",
+      "mentions": 2
+    },
+    {
       "digits": "52",
       "mentions": 2
     },
@@ -268,13 +269,13 @@
     {
       "digits": "74",
       "mentions": 2
-    },
-    {
-      "digits": "76",
-      "mentions": 2
     }
   ],
   "topThree": [
+    {
+      "digits": "542",
+      "mentions": 2
+    },
     {
       "digits": "016",
       "mentions": 1
@@ -308,11 +309,7 @@
       "mentions": 1
     },
     {
-      "digits": "248",
-      "mentions": 1
-    },
-    {
-      "digits": "265",
+      "digits": "244",
       "mentions": 1
     }
   ]
