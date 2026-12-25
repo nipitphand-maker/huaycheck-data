@@ -2,9 +2,91 @@
   "schemaVersion": 1,
   "drawDate": "2027-01-01",
   "drawDateThai": "1 มกราคม 2570",
-  "generatedAt": "2026-12-17T12:37:45.457Z",
-  "sourceCount": 0,
-  "sources": [],
-  "topTwo": [],
-  "topThree": []
+  "generatedAt": "2026-12-25T13:18:40.737Z",
+  "sourceCount": 1,
+  "sources": [
+    {
+      "site": "sanook",
+      "name": "หวยปฏิทินจีน",
+      "url": "https://www.sanook.com/news/9916610/",
+      "lead": [
+        "0",
+        "1",
+        "4",
+        "7"
+      ],
+      "two": [
+        "01",
+        "04",
+        "07",
+        "14",
+        "17",
+        "47"
+      ],
+      "three": [
+        "014",
+        "017",
+        "047",
+        "147",
+        "914",
+        "947"
+      ],
+      "lines": [],
+      "images": [
+        "https://s.isanook.com/ns/0/ud/1983/9916610/lotto.jpg"
+      ]
+    }
+  ],
+  "topTwo": [
+    {
+      "digits": "01",
+      "mentions": 1
+    },
+    {
+      "digits": "04",
+      "mentions": 1
+    },
+    {
+      "digits": "07",
+      "mentions": 1
+    },
+    {
+      "digits": "14",
+      "mentions": 1
+    },
+    {
+      "digits": "17",
+      "mentions": 1
+    },
+    {
+      "digits": "47",
+      "mentions": 1
+    }
+  ],
+  "topThree": [
+    {
+      "digits": "014",
+      "mentions": 1
+    },
+    {
+      "digits": "017",
+      "mentions": 1
+    },
+    {
+      "digits": "047",
+      "mentions": 1
+    },
+    {
+      "digits": "147",
+      "mentions": 1
+    },
+    {
+      "digits": "914",
+      "mentions": 1
+    },
+    {
+      "digits": "947",
+      "mentions": 1
+    }
+  ]
 }
