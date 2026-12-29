@@ -2,9 +2,59 @@
   "schemaVersion": 1,
   "drawDate": "2027-01-01",
   "drawDateThai": "1 มกราคม 2570",
-  "generatedAt": "2026-12-28T15:52:54.569Z",
-  "sourceCount": 1,
+  "generatedAt": "2026-12-29T01:35:11.235Z",
+  "sourceCount": 2,
   "sources": [
+    {
+      "site": "sanook",
+      "name": "หวยคำชะโนด",
+      "url": "https://news.sanook.com/9916802/",
+      "lead": [
+        "3",
+        "2"
+      ],
+      "two": [
+        "82",
+        "81",
+        "09",
+        "80",
+        "10",
+        "87",
+        "17",
+        "85",
+        "62",
+        "89",
+        "72",
+        "02",
+        "29",
+        "06",
+        "07",
+        "69",
+        "79"
+      ],
+      "three": [
+        "285",
+        "289"
+      ],
+      "lines": [
+        {
+          "label": "เลขท้าย 3 ตัว",
+          "text": "285, 289"
+        },
+        {
+          "label": "เลขท้าย 2 ตัว (เลขเน้น)",
+          "text": "82, 81, 09"
+        },
+        {
+          "label": "เลขท้าย 2 ตัว (ชุดรอง)",
+          "text": "80, 10, 87, 17, 85, 62, 89, 72, 02, 29, 06, 07, 69, 79"
+        }
+      ],
+      "images": [
+        "https://s.isanook.com/ns/0/ud/1983/9916802/s__842153988_0.jpg",
+        "https://s.isanook.com/ns/0/ud/1983/9916802/s__842153987_0.jpg"
+      ]
+    },
     {
       "site": "sanook",
       "name": "หวยปฏิทินจีน",
@@ -56,47 +106,55 @@
   ],
   "topTwo": [
     {
-      "digits": "01",
-      "mentions": 1
-    },
-    {
       "digits": "02",
-      "mentions": 1
-    },
-    {
-      "digits": "04",
-      "mentions": 1
+      "mentions": 2
     },
     {
       "digits": "06",
-      "mentions": 1
+      "mentions": 2
     },
     {
       "digits": "07",
-      "mentions": 1
+      "mentions": 2
     },
     {
       "digits": "09",
-      "mentions": 1
+      "mentions": 2
     },
     {
       "digits": "10",
-      "mentions": 1
-    },
-    {
-      "digits": "14",
-      "mentions": 1
+      "mentions": 2
     },
     {
       "digits": "17",
-      "mentions": 1
+      "mentions": 2
     },
     {
       "digits": "29",
-      "mentions": 1
+      "mentions": 2
+    },
+    {
+      "digits": "62",
+      "mentions": 2
+    },
+    {
+      "digits": "69",
+      "mentions": 2
+    },
+    {
+      "digits": "72",
+      "mentions": 2
     }
   ],
   "topThree": [
+    {
+      "digits": "285",
+      "mentions": 2
+    },
+    {
+      "digits": "289",
+      "mentions": 2
+    },
     {
       "digits": "014",
       "mentions": 1
@@ -111,14 +169,6 @@
     },
     {
       "digits": "147",
-      "mentions": 1
-    },
-    {
-      "digits": "285",
-      "mentions": 1
-    },
-    {
-      "digits": "289",
       "mentions": 1
     },
     {
